@@ -1,0 +1,4 @@
+Product,Profit_per_Unit,Labor_Hours,Machine_Hours,Raw_Material_Units,Max_Demand
+Smartphone,5000,3,2,4,700
+Laptop,8000,5,4,6,400
+Tablet,3500,2,1,3,600
